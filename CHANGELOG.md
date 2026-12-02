@@ -1,5 +1,12 @@
 # Love Loud Meals – changelog
 
+## 0.9.4
+
+Released 2 Dec 2026
+
+- **Four more one-page guides.** Volunteer onboarding (on the Volunteers page), Approvals & reviews for Bill and Shamilla (on Recipients and Quarterly Reviews), Annual roster set-up and the Volunteer page guide (both on the Roster page). Signed-in volunteers also get a "How this page works (PDF)" link at the top of their page.
+- **Volunteer greeting points to Respond.** The line under "Hi …" now says how many Saturdays need confirming and points to the Respond tab.
+
 ## 0.9.3
 
 Released 2 Dec 2026
