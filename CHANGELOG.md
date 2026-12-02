@@ -1,5 +1,12 @@
 # Love Loud Meals – changelog
 
+## 0.9.3
+
+Released 2 Dec 2026
+
+- **Volunteer portal: tabs, with the roster near the top.** After signing in, volunteers now see a row of tabs straight under the greeting, left to right: Today's routes (only on the Saturday they are rostered, once they have confirmed – their run sheet and the route cards), Respond (their current or next rostered Saturday, with ✓ Available / ✗ Can't make it / 🔄 Swapped for each role), Roster (the full roster, as before) and Past weeks (each Saturday they served in the last 12 months, with role, route size and their answer). Tapping a tab opens it; the portal opens on Today's routes on the day, otherwise on Respond if something needs answering, otherwise on the Roster. Add to calendar, My details and Away dates follow below. The run sheet now appears on the day itself rather than from the Thursday before.
+- **One-page guides are for admins only.** The guide buttons only show on admin pages, and the PDFs are now handed out through wp-admin to signed-in admins and approvers; a direct link to the file is refused.
+
 ## 0.9.2
 
 Released 2 Dec 2026
