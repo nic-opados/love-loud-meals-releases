@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.1
+
+Released 2 Dec 2026
+
+- **One-page guides beside the page headings.** This Week, Roster, Recipients and Volunteers each have a small guide button next to their heading that opens a one-page printable guide (A4 landscape PDF) for that screen. This Week also has the Weekly routine guide. Handy for new admins and for printing.
+
 ## 0.9.0
 
 Released 2 Dec 2026

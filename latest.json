@@ -1,6 +1,6 @@
 {
-    "version": "0.9.0",
-    "zip": "releases/love-loud-meals-0.9.0.zip",
+    "version": "0.9.1",
+    "zip": "releases/love-loud-meals-0.9.1.zip",
     "published": "2026-12-02",
-    "notes": "Released 2 Dec 2026\n\n- **Updates install from the Plugins screen.** New versions are now published to github.com/nic-opados/love-loud-meals-releases. WordPress checks for them twice a day, shows \"There is a new version of Love Loud Meals available\" on the Plugins screen with the release notes under \"View details\", and offers Update now and Enable auto-updates – no more downloading and uploading zips. This is the last version that has to be installed by hand.\n"
+    "notes": "Released 2 Dec 2026\n\n- **One-page guides beside the page headings.** This Week, Roster, Recipients and Volunteers each have a small guide button next to their heading that opens a one-page printable guide (A4 landscape PDF) for that screen. This Week also has the Weekly routine guide. Handy for new admins and for printing.\n"
 }
