@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.2
+
+Released 2 Dec 2026
+
+- **Volunteers list: Role, Home suburb and Status filters.** The role tabs on the Volunteers list are now three drop-downs that filter as soon as you pick: Role (All Roles by default, or Drivers, Coordinators, Bread Collectors, Cooks, Fruit/Veg, Unassigned), Home suburb (All by default, or one suburb, or "(No suburb)") and Status (Active by default, Inactive or All). Each option shows how many people it matches. With All Roles, the Roles column lists everyone's roles. Reset goes back to the defaults.
+
 ## 0.9.1
 
 Released 2 Dec 2026
