@@ -1,5 +1,14 @@
 # Love Loud Meals – changelog
 
+## 0.9.5
+
+Released 2 Dec 2026
+
+- **New Calendar of key dates.** Love Loud › Calendar lists Victorian public holidays, school holidays, church and prayer days, community festivals and anything else worth planning around, in three views: Year on a page (twelve month grids and every date), Quarters and School terms (each term and holiday with its delivery Saturdays). Filter by type, print, and add, edit or remove dates. Starts with the 2027 Victorian public holidays and school holidays, Lunar New Year and the Clayton Festival. Key dates also show beside each Saturday on the Roster and at the top of This Week.
+- **Holiday breaks are now an Admin setting.** Admin › Holiday breaks sets the times with no deliveries (name, first and last day). Every Saturday inside a break becomes a pause week – no deliveries, roster or messages, and not numbered – and the week numbers after it are worked out again. Past weeks never change. Pause weeks already in the system (from the roster import) become the first break, so nothing changes on upgrade.
+- **Admin help.** Admin › Help explains the admin side: settings, holiday breaks, the calendar, templates and website text, the Comms and Audit logs, reports, reviews and ideas, import, routes and maps, and updates.
+- **Settings: the "Calendar" tab is now "Volunteer calendar".** so it isn't confused with the new Calendar page.
+
 ## 0.9.4
 
 Released 2 Dec 2026
