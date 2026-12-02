@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.6
+
+Released 3 Dec 2026
+
+- **Swaps update the roster.** When a volunteer swaps and names who is covering, and that name matches one of our active volunteers, the roster now changes to the new person straight away (with a note "Swapped from …"). Route sheets, the All Routes sheet, the WhatsApp messages, reminders and the new person's own page all use the new name, and the Print panel shows which printouts to redo. The new person still confirms as usual. The "Who is covering?" box is now a pick-list of active volunteers (those who do the role first, then everyone else), on the volunteer page and the WhatsApp confirm link, so a swap always names someone the roster can use; anyone not on the list means choosing "Can't make it" and telling the coordinators. Swaps recorded before this version are applied the next time This Week is opened, once only – if you put someone back by hand, it stays.
+
 ## 0.9.5
 
 Released 2 Dec 2026
