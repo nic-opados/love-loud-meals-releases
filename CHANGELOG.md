@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.8
+
+Released 3 Dec 2026
+
+- **Volunteer guide page 2 updated.** Fruit & veg boxes are delivered as is to the designated households; drivers share their driver notes back in the drivers' WhatsApp group when they report in; and an example map shows a route planned in order from the church.
+
 ## 0.9.7
 
 Released 3 Dec 2026
