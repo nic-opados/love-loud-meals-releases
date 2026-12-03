@@ -1,6 +1,6 @@
 {
-    "version": "0.9.9",
-    "zip": "releases/love-loud-meals-0.9.9.zip",
+    "version": "0.9.10",
+    "zip": "releases/love-loud-meals-0.9.10.zip",
     "published": "2026-12-03",
-    "notes": "Released 3 Dec 2026\n\n- **Volunteer guide is now public.** The volunteer guide link opens for anyone, with no sign-in, so it can be shared in the WhatsApp group and always shows the latest version. The Volunteers page shows the link with a Copy link button. The admin guides still need an admin sign-in.\n"
+    "notes": "Released 3 Dec 2026\n\n- **Short link for the volunteer guide.** The volunteer guide now opens at /guide (meals.loveloud.org.au/guide), the link shown on the Volunteers page. The old ?llm_guide=1 link still works. New shortcode [loveloud_volunteer_guide] puts a link to the guide on any page; add text=\"…\" to change the words.\n"
 }

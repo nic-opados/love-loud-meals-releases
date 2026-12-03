@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.10
+
+Released 3 Dec 2026
+
+- **Short link for the volunteer guide.** The volunteer guide now opens at /guide (meals.loveloud.org.au/guide), the link shown on the Volunteers page. The old ?llm_guide=1 link still works. New shortcode [loveloud_volunteer_guide] puts a link to the guide on any page; add text="…" to change the words.
+
 ## 0.9.9
 
 Released 3 Dec 2026
