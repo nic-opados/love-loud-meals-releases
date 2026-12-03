@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.11
+
+Released 3 Dec 2026
+
+- **Funding acknowledgment on the home page.** A new section near the bottom of the home page: "This project received funding from the Victorian Government through the Suburban Rail Loop East Community Projects Fund." with the Suburban Rail Loop East and SRL Community Projects Fund logos, as on the b@clayton page. Edit the words and logos under Love Loud > Page Content > Home (leave the text empty to hide it).
+
 ## 0.9.10
 
 Released 3 Dec 2026

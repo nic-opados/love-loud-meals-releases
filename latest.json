@@ -1,6 +1,6 @@
 {
-    "version": "0.9.10",
-    "zip": "releases/love-loud-meals-0.9.10.zip",
+    "version": "0.9.11",
+    "zip": "releases/love-loud-meals-0.9.11.zip",
     "published": "2026-12-03",
-    "notes": "Released 3 Dec 2026\n\n- **Short link for the volunteer guide.** The volunteer guide now opens at /guide (meals.loveloud.org.au/guide), the link shown on the Volunteers page. The old ?llm_guide=1 link still works. New shortcode [loveloud_volunteer_guide] puts a link to the guide on any page; add text=\"…\" to change the words.\n"
+    "notes": "Released 3 Dec 2026\n\n- **Funding acknowledgment on the home page.** A new section near the bottom of the home page: \"This project received funding from the Victorian Government through the Suburban Rail Loop East Community Projects Fund.\" with the Suburban Rail Loop East and SRL Community Projects Fund logos, as on the b@clayton page. Edit the words and logos under Love Loud > Page Content > Home (leave the text empty to hide it).\n"
 }
