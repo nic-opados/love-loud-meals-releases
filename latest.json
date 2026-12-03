@@ -1,6 +1,6 @@
 {
-    "version": "0.9.8",
-    "zip": "releases/love-loud-meals-0.9.8.zip",
+    "version": "0.9.9",
+    "zip": "releases/love-loud-meals-0.9.9.zip",
     "published": "2026-12-03",
-    "notes": "Released 3 Dec 2026\n\n- **Volunteer guide page 2 updated.** Fruit & veg boxes are delivered as is to the designated households; drivers share their driver notes back in the drivers' WhatsApp group when they report in; and an example map shows a route planned in order from the church.\n"
+    "notes": "Released 3 Dec 2026\n\n- **Volunteer guide is now public.** The volunteer guide link opens for anyone, with no sign-in, so it can be shared in the WhatsApp group and always shows the latest version. The Volunteers page shows the link with a Copy link button. The admin guides still need an admin sign-in.\n"
 }

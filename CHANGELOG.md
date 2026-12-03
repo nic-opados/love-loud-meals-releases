@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.9
+
+Released 3 Dec 2026
+
+- **Volunteer guide is now public.** The volunteer guide link opens for anyone, with no sign-in, so it can be shared in the WhatsApp group and always shows the latest version. The Volunteers page shows the link with a Copy link button. The admin guides still need an admin sign-in.
+
 ## 0.9.8
 
 Released 3 Dec 2026
