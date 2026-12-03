@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.7
+
+Released 3 Dec 2026
+
+- **Volunteer guide now two pages.** Page 1 (your volunteer page) now says to pick who is covering from the list when swapping. New page 2, "Your Saturday: what to expect": the coordinators' reminder in the chat group, arriving at the church, route sheets and personalised bags lined up on the foyer floor, fruit & veggie boxes, routes planned in order, support contacts (Bill, Nic, Lash) and reporting back in the drivers' chat group.
+
 ## 0.9.6
 
 Released 3 Dec 2026

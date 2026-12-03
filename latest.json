@@ -1,6 +1,6 @@
 {
-    "version": "0.9.6",
-    "zip": "releases/love-loud-meals-0.9.6.zip",
-    "published": "2026-12-02",
-    "notes": "Released 3 Dec 2026\n\n- **Swaps update the roster.** When a volunteer swaps and names who is covering, and that name matches one of our active volunteers, the roster now changes to the new person straight away (with a note \"Swapped from …\"). Route sheets, the All Routes sheet, the WhatsApp messages, reminders and the new person's own page all use the new name, and the Print panel shows which printouts to redo. The new person still confirms as usual. The \"Who is covering?\" box is now a pick-list of active volunteers (those who do the role first, then everyone else), on the volunteer page and the WhatsApp confirm link, so a swap always names someone the roster can use; anyone not on the list means choosing \"Can't make it\" and telling the coordinators. Swaps recorded before this version are applied the next time This Week is opened, once only – if you put someone back by hand, it stays.\n"
+    "version": "0.9.7",
+    "zip": "releases/love-loud-meals-0.9.7.zip",
+    "published": "2026-12-03",
+    "notes": "Released 3 Dec 2026\n\n- **Volunteer guide now two pages.** Page 1 (your volunteer page) now says to pick who is covering from the list when swapping. New page 2, \"Your Saturday: what to expect\": the coordinators' reminder in the chat group, arriving at the church, route sheets and personalised bags lined up on the foyer floor, fruit & veggie boxes, routes planned in order, support contacts (Bill, Nic, Lash) and reporting back in the drivers' chat group.\n"
 }
