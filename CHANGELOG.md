@@ -1,5 +1,15 @@
 # Love Loud Meals – changelog
 
+## 0.9.12
+
+Released 10 Dec 2026
+
+- **Google sign-in only.** The WordPress login page now shows only "Sign in with Google": the username and password boxes and the GitHub, LinkedIn and X buttons are hidden, and password sign-ins are refused. Switch it off under Admin > Settings > Sign-in, or add define( 'LLM_ALLOW_PASSWORD_LOGIN', true ); to wp-config.php if Google sign-in ever stops working. Volunteers are not affected.
+- **Several flyers for a week.** This Week shows each flyer as a small thumbnail (Flyer 1, Flyer 2…) with × to remove it; "+ Add flyer" uploads another, and "copy from…" adds another week's flyers.
+- **Swap back.** When someone covered a volunteer in the last 8 weeks (e.g. Bennie took Pub's Route B last week) and is on this week while that volunteer isn't, This Week asks "Swap back?" – one click puts the original volunteer on this week instead, and the route sheets and messages follow. "No" keeps the roster as it is.
+- **Map no longer zooms when you scroll the page.** Click the map first to zoom with the scroll wheel; it stops again when the mouse leaves the map. Route D and Sunday pickup stops now have their own colours on the map.
+- **Fix: the Roster page's guide button read "Volunteer guide guide".** 
+
 ## 0.9.11
 
 Released 3 Dec 2026
