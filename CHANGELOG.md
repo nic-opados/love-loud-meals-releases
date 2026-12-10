@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.13
+
+Released 10 Dec 2026
+
+- **Two links added to the end of the site menu.** Admin Login (goes to wp-admin) and Clayton Church of Christ (claytonchurch.org.au, opens in a new tab). Change or remove them under Love Loud > Page Content > Home > Extra links ("Label | URL", one per line).
+
 ## 0.9.12
 
 Released 10 Dec 2026
