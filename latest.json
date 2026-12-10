@@ -1,6 +1,6 @@
 {
-    "version": "0.9.13",
-    "zip": "releases/love-loud-meals-0.9.13.zip",
+    "version": "0.9.14",
+    "zip": "releases/love-loud-meals-0.9.14.zip",
     "published": "2026-12-10",
-    "notes": "Released 10 Dec 2026\n\n- **Two links added to the end of the site menu.** Admin Login (goes to wp-admin) and Clayton Church of Christ (claytonchurch.org.au, opens in a new tab). Change or remove them under Love Loud > Page Content > Home > Extra links (\"Label | URL\", one per line).\n"
+    "notes": "Released 11 Dec 2026\n\n- **One button for all A4 pages.** This Week's Print panel now has \"All A4 pages\": the All Routes sheet for the coordinators followed by one route sheet per driver, in a single printout. \"Yes – mark as printed\" ticks off both. Bag labels stay separate (label printer), and \"Reprint just one\" still prints the All Routes sheet or a single route on its own.\n- **Fix: Sunday pickups no longer show as \"Route P not printed yet\" – they have no route sheet.** \n"
 }

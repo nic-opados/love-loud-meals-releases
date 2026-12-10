@@ -1,5 +1,12 @@
 # Love Loud Meals – changelog
 
+## 0.9.14
+
+Released 11 Dec 2026
+
+- **One button for all A4 pages.** This Week's Print panel now has "All A4 pages": the All Routes sheet for the coordinators followed by one route sheet per driver, in a single printout. "Yes – mark as printed" ticks off both. Bag labels stay separate (label printer), and "Reprint just one" still prints the All Routes sheet or a single route on its own.
+- **Fix: Sunday pickups no longer show as "Route P not printed yet" – they have no route sheet.** 
+
 ## 0.9.13
 
 Released 10 Dec 2026
