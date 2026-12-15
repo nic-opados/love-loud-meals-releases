@@ -1,6 +1,6 @@
 {
-    "version": "0.9.14",
-    "zip": "releases/love-loud-meals-0.9.14.zip",
-    "published": "2026-12-10",
-    "notes": "Released 11 Dec 2026\n\n- **One button for all A4 pages.** This Week's Print panel now has \"All A4 pages\": the All Routes sheet for the coordinators followed by one route sheet per driver, in a single printout. \"Yes – mark as printed\" ticks off both. Bag labels stay separate (label printer), and \"Reprint just one\" still prints the All Routes sheet or a single route on its own.\n- **Fix: Sunday pickups no longer show as \"Route P not printed yet\" – they have no route sheet.** \n"
+    "version": "0.9.15",
+    "zip": "releases/love-loud-meals-0.9.15.zip",
+    "published": "2026-12-15",
+    "notes": "Released 15 Dec 2026\n\n- **New Team tab under Admin.** Lists everyone who can sign in to run Love Loud (Administrators and Love Loud Approvers) with their email, role and mobile. \"Add a Team Member\" takes a first name, surname, church email (just the part before the @), optional mobile and role, creates their login and emails them how to sign in with Google. Only claytonchurch.org.au emails are accepted.\n- **Change Role and Remove Access.** Administrators can switch someone between Approver and Administrator, or remove their access (the account is kept with no role). You can't change your own access, and the last Administrator can't be removed. Approvers see the list but can't change it. Team changes are recorded in the Audit Log.\n"
 }
