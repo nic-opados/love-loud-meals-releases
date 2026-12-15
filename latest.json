@@ -1,7 +1,7 @@
 {
-    "version": "0.9.20",
-    "zip": "releases/love-loud-meals-0.9.20.zip",
+    "version": "0.9.21",
+    "zip": "releases/love-loud-meals-0.9.21.zip",
     "published": "2026-12-15",
     "channel": "live",
-    "notes": "Released 16 Dec 2026\n\n- **Clearer sign-in page.** The login page now has one full-width \"Sign in with Google\" button (it was a small unlabelled G) and says which Google account to use (the team email domain). Arriving from an admin link – e.g. the menu's Admin Login or an expired session – goes straight on to Google; after signing out, or if Google sign-in fails, the page waits for you instead.\n"
+    "notes": "Released 16 Dec 2026\n\n- **Tidier site menu.** The top menu now shows only Roster, FAQs, Privacy Policy, Admin Login and Clayton Church of Christ (which opens in a new tab), instead of every page on the site. Change the links or their order under Love Loud › Admin › Page Content › Home › Site menu (\"Label | URL\", one per line); leave it empty to go back to the theme's menu.\n"
 }
