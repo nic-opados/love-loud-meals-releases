@@ -1,7 +1,7 @@
 {
-    "version": "0.9.23",
-    "zip": "releases/love-loud-meals-0.9.23.zip",
+    "version": "0.9.24",
+    "zip": "releases/love-loud-meals-0.9.24.zip",
     "published": "2026-12-16",
     "channel": "dev",
-    "notes": "Released 16 Dec 2026\n\n- **Swaps for couples who share a route.** A route is one car, so when one of a couple who share a route (e.g. Lena / Hung) swaps, the person covering now takes the whole route – the other partner is removed too, instead of being left on it.\n- **Swapping dates in one step.** After choosing who is covering, the swap form now lists that person's upcoming weeks: pick the week you're taking instead and you're put on it straight away (a couple goes on together). Leave it on \"No – they're just covering\" if it isn't an exchange. Works on the \"can you make it?\" page and on My Roster.\n"
+    "notes": "Released 16 Dec 2026\n\n- **Spam check on Ideas & Suggestions.** The home page Ideas & Suggestions form can now show Cloudflare Turnstile's \"Verify you are human\" check (usually just a tick that happens by itself – no picture puzzles). Turn it on by entering the Turnstile site key and secret under Settings › Connections (system admin). Suggestions containing web links, or that are mostly symbols and numbers, are now quietly discarded and noted in the Activity Log, without emailing the team.\n"
 }
