@@ -1,7 +1,7 @@
 {
-    "version": "0.9.22",
-    "zip": "releases/love-loud-meals-0.9.22.zip",
+    "version": "0.9.23",
+    "zip": "releases/love-loud-meals-0.9.23.zip",
     "published": "2026-12-16",
     "channel": "dev",
-    "notes": "Released 16 Dec 2026\n\n- **Branded \"can you make it?\" page.** The page volunteers open from the link in their reminder text now looks like the rest of the site: the site's Manrope font and colours, a Love Loud header with the logo, and the same rounded buttons. It works the same way – Yes, Can't make it, or I've swapped. At the bottom there's a \"Go to Volunteer Sign-In\" button so a volunteer can jump into the main site to see the full roster and their details. The button and the line under it can be changed under Love Loud › Admin › Page Content › Confirm links.\n"
+    "notes": "Released 16 Dec 2026\n\n- **Swaps for couples who share a route.** A route is one car, so when one of a couple who share a route (e.g. Lena / Hung) swaps, the person covering now takes the whole route – the other partner is removed too, instead of being left on it.\n- **Swapping dates in one step.** After choosing who is covering, the swap form now lists that person's upcoming weeks: pick the week you're taking instead and you're put on it straight away (a couple goes on together). Leave it on \"No – they're just covering\" if it isn't an exchange. Works on the \"can you make it?\" page and on My Roster.\n"
 }
