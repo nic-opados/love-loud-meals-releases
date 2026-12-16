@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.26
+
+Released 16 Dec 2026
+
+- **Volunteer messages.** Volunteers can now message each other on the volunteer page – a new Messages tab (with a count of unread messages) lists their conversations, and they can start a new one with any active volunteer. Mobile numbers aren't shown. The person messaged gets a text with a link to reply (at most once every 30 minutes per conversation; turn this off under Settings › Connections), and an open conversation updates by itself every 15 seconds. Swap requests have a "Message …" link so the two people can talk it through. Coordinators can read all messages under Love Loud › Volunteer Messages, and volunteers are told so on the page.
+
 ## 0.9.24
 
 Released 16 Dec 2026

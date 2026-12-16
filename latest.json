@@ -1,7 +1,7 @@
 {
-    "version": "0.9.24",
-    "zip": "releases/love-loud-meals-0.9.24.zip",
+    "version": "0.9.26",
+    "zip": "releases/love-loud-meals-0.9.26.zip",
     "published": "2026-12-16",
     "channel": "live",
-    "notes": "Released 16 Dec 2026\n\n- **Spam check on Ideas & Suggestions.** The home page Ideas & Suggestions form can now show Cloudflare Turnstile's \"Verify you are human\" check (usually just a tick that happens by itself – no picture puzzles). Turn it on by entering the Turnstile site key and secret under Settings › Connections (system admin). Suggestions containing web links, or that are mostly symbols and numbers, are now quietly discarded and noted in the Activity Log, without emailing the team.\n"
+    "notes": "Released 16 Dec 2026\n\n- **Volunteer messages.** Volunteers can now message each other on the volunteer page – a new Messages tab (with a count of unread messages) lists their conversations, and they can start a new one with any active volunteer. Mobile numbers aren't shown. The person messaged gets a text with a link to reply (at most once every 30 minutes per conversation; turn this off under Settings › Connections), and an open conversation updates by itself every 15 seconds. Swap requests have a \"Message …\" link so the two people can talk it through. Coordinators can read all messages under Love Loud › Volunteer Messages, and volunteers are told so on the page.\n"
 }
