@@ -1,7 +1,7 @@
 {
-    "version": "0.9.25",
-    "zip": "releases/love-loud-meals-0.9.25.zip",
+    "version": "0.9.26",
+    "zip": "releases/love-loud-meals-0.9.26.zip",
     "published": "2026-12-16",
     "channel": "dev",
-    "notes": "Released 16 Dec 2026\n\n- **Swap requests.** A volunteer who can't make their week can press \"🙋 Find a swap\" in their own roster cell – either swapping dates (they take one of the other person's weeks) or just asking for cover, with an optional note. Everyone who does that role, is active, isn't away and isn't already on that Saturday is texted their own link and sees the request on their volunteer page. They answer \"Yes, I'll do it\" or \"Not this time\", with an optional message, and for a date swap choose which of their weeks the asker takes. The first yes wins: both weeks are changed on the roster (a couple on one route moves together), the asker is texted, and the coordinators get the usual swap email. If everyone says no, or nobody says yes by Thursday 8 pm before the Saturday, the asker and the coordinators are told so they can arrange cover. Requests can be cancelled from the volunteer page, and everything is in the Activity Log.\n- **Updates show up sooner.** The site now checks GitHub for a new version every hour (was every 6 hours) and always gets the latest answer, so a version released a few minutes earlier isn't missed.\n"
+    "notes": "Released 16 Dec 2026\n\n- **Volunteer messages.** Volunteers can now message each other on the volunteer page – a new Messages tab (with a count of unread messages) lists their conversations, and they can start a new one with any active volunteer. Mobile numbers aren't shown. The person messaged gets a text with a link to reply (at most once every 30 minutes per conversation; turn this off under Settings › Connections), and an open conversation updates by itself every 15 seconds. Swap requests have a \"Message …\" link so the two people can talk it through. Coordinators can read all messages under Love Loud › Volunteer Messages, and volunteers are told so on the page.\n"
 }
