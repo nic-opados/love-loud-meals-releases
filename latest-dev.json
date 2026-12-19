@@ -1,7 +1,7 @@
 {
-    "version": "0.9.26",
-    "zip": "releases/love-loud-meals-0.9.26.zip",
-    "published": "2026-12-16",
+    "version": "0.9.27",
+    "zip": "releases/love-loud-meals-0.9.27.zip",
+    "published": "2026-12-20",
     "channel": "dev",
-    "notes": "Released 16 Dec 2026\n\n- **Volunteer messages.** Volunteers can now message each other on the volunteer page – a new Messages tab (with a count of unread messages) lists their conversations, and they can start a new one with any active volunteer. Mobile numbers aren't shown. The person messaged gets a text with a link to reply (at most once every 30 minutes per conversation; turn this off under Settings › Connections), and an open conversation updates by itself every 15 seconds. Swap requests have a \"Message …\" link so the two people can talk it through. Coordinators can read all messages under Love Loud › Volunteer Messages, and volunteers are told so on the page.\n"
+    "notes": "Released 20 Dec 2026\n\n- **Export for Love Loud HQ.** Love Loud › Admin › Import has a new \"Export For Love Loud HQ\" section (system admin only) that downloads everything in Love Loud – recipients, volunteers, roster, deliveries, messages, ideas, the Activity Log, settings, page content, FAQs, templates, rostering rules, key dates and holiday breaks – as one file to import into Love Loud HQ, the new app being built alongside this plugin. API keys and passwords are never included. Private notes are only included if you tick the box, and every export is written to the Activity Log.\n"
 }

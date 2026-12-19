@@ -1,5 +1,11 @@
 # Love Loud Meals – changelog
 
+## 0.9.27
+
+Released 20 Dec 2026
+
+- **Export for Love Loud HQ.** Love Loud › Admin › Import has a new "Export For Love Loud HQ" section (system admin only) that downloads everything in Love Loud – recipients, volunteers, roster, deliveries, messages, ideas, the Activity Log, settings, page content, FAQs, templates, rostering rules, key dates and holiday breaks – as one file to import into Love Loud HQ, the new app being built alongside this plugin. API keys and passwords are never included. Private notes are only included if you tick the box, and every export is written to the Activity Log.
+
 ## 0.9.26
 
 Released 16 Dec 2026
